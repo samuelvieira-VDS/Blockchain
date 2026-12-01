@@ -1,0 +1,20 @@
+{
+  "name": "blockchain-simulador",
+  "version": "1.0.0",
+  "description": "Simulador didático de blockchain e mineração com Proof of Work (aula IFTM)",
+  "main": "simulacao.js",
+  "scripts": {
+    "start": "node simulacao.js",
+    "aula": "node simulacao.js --pausa",
+    "dificil": "node simulacao.js --zeros=5",
+    "halving": "node simulacao.js --blocos=5",
+    "extranonce": "node simulacao.js --blocos=1 --nonce-max=20000",
+    "fraude": "node fraude.js",
+    "fraude-aula": "node fraude.js --pausa",
+    "ajuda": "node simulacao.js --ajuda"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
